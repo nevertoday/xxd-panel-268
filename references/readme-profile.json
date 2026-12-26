@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 268｜Quiet Symbol: compresses the subject of a photo into one tiny, quiet visual mark like a private collection stamp or organic, naive icon — just enough outline, pose and a few flat colour blocks to recall the original, soft lines, slight grain, paper texture and imperfect hand-drawn edges, a very small palette of soft, clear colours taken from the photo, the mark very small and placed centred, off-centre, against the edge or cropped on a large field of blank paper where the white space is the main element, and a few tiny words set as a collection label rather than a title. Not a commercial logo or cartoon. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-268 or asks for a tiny minimal symbol, naive icon or quiet personal mark from a photo.",
-  "short_description": "安静符号：把照片主体收成一个极小、安静、像私人收藏标记的视觉符号",
+  "short_description": "极小一枚图记·符号化提炼·收藏小标签：把照片主体收成一个极小、安静、像私人收藏标记的视觉符号",
   "zh-CN": {
-    "name": "安静符号",
+    "name": "极小一枚图记·符号化提炼·收藏小标签",
+    "old_name": "安静符号",
+    "open": "白纸空着一大片，中间只有小小一枚图记，底下配一行更小的字。一只旧皮手套、一瓶墨水，到这里都像谁悄悄收起来的东西。",
+    "points": [
+      {
+        "title": "瓶贴蜘蛛放大才显滑稽",
+        "text": "黑墨水瓶那张，蜘蛛原本缩在瓶贴英文中间，小得难辨五官。下半张单把它放大印在米白纸页正中，礼帽、咧嘴和握蘸水笔的长腿全都清楚，商标里藏着的滑稽劲儿这才露出来。",
+        "sample": "sample-03.png"
+      },
+      {
+        "title": "脏手套印成了纪念章",
+        "text": "旧皮手套那张，深褐指头和浅黄掌心套色，糙边和漏白像印油没蘸匀。原图里看着嫌脏的污渍，靠这层手工印痕和「WORK LEAVES A MARK」，反倒像枚工坊印章。",
+        "sample": "sample-02.png"
+      }
+    ],
+    "trick": "画小，是第一个决定。主角删到只剩一眼能认的轮廓，放进大片空白里，占的地方越小，越显得是特意留下的。颜色挑两三种就够，调得柔一点；边缘留一点手工的不齐，它就和冷冰冰的商业标志分开了。",
+    "trick_prompt": "将主体提炼为极小尺度的视觉符号，置于大片带纸纹的空白中；简化轮廓、少量柔和色块，边缘略带手工的不齐，底下配一行极小的注记字。",
+    "when": "日常旧物、文具或户外动物：一只旧皮手套、老墨水瓶、折纸鹤或黑雁。",
     "tagline": "把照片主体收成一个极小、安静、像私人收藏标记的视觉符号。",
     "look": "只留下看到就能想到原物的那一点：一个轮廓、一个姿态和少量扁平色块，做成一个很小的稚拙图标。线条柔和，边缘有手工误差，带一点颗粒和纸纹，像手画后被保存下来的小标记，不像冷冰冰的商业 Logo。颜色从照片里取很少的几种，柔和、清透。符号非常小，放在一大片空白纸面上，可居中、偏心、贴边或被裁切，留白才是画面的主角。旁边只有几个细小的字，像收藏标签或品牌注记。",
     "traits": ["极简符号", "稚拙图标", "情绪标记", "极端留白", "私人收藏", "极少颜色"],
