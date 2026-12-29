@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 268｜Quiet Symbol
+# XXD Panel 268｜Tiny Keepsake Icon · Symbolic Simplification · Collector Label
 
 **Compresses the subject of your photo into one tiny, quiet mark, like a stamp in a private collection.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+A broad stretch of white paper sits empty, with one tiny mark in the centre and an even smaller line of text beneath it. An old leather glove and a bottle of ink both feel like things someone quietly tucked away.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-03.png" alt="Enlarging the bottle-label spider brings out the joke"><br><strong>Enlarging the bottle-label spider brings out the joke</strong><br>In the black ink bottle image, the spider sits small among the English lettering on the label, too tiny to make out its features. In the lower half, it is enlarged and printed on its own in the centre of an ivory page: its top hat, broad grin and long legs, one holding a dip pen, all come into view. That brings out the comic touch hidden in the label.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-02.png" alt="The stained glove becomes a keepsake stamp"><br><strong>The stained glove becomes a keepsake stamp</strong><br>In the old leather glove image, deep brown fingers and a pale yellow palm are printed in layers, with rough edges and white gaps like unevenly inked marks. The stains that looked dirty in the original photo now feel like a workshop stamp, thanks to those handmade print marks and “WORK LEAVES A MARK”.</td>
+  </tr>
+</table>
+
+**Steal this trick:** Start by making the subject small. Reduce the subject to an outline you can recognise at a glance, then set it in a large field of blank space. The less room it takes up, the more deliberate its presence feels. Two or three colours are enough; keep them soft, and leave the edges slightly uneven, as if drawn by hand. That keeps it from looking like a cold, impersonal logo.
+
+Copy this line:
+
+> Reduce the subject to a tiny visual symbol, set in a large field of blank space with visible paper grain; simplify the outline, use a few soft colour shapes, leave the edges slightly uneven by hand, and add one very small line of annotation beneath it.
+
+**When to use it:** For everyday old objects, stationery or animals outdoors: an old leather glove, an old ink bottle, an origami crane or a Canada goose.
+
+**Formerly:** Quiet Symbol<br>**Keywords:** Minimal symbol · Naïve icon · Emotional mark · Extreme white space · Private collection · Very few colours
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 268 prompt.
 
-- **What it looks like:** Only the bit that instantly recalls the original remains: an outline, a pose and a few flat colour blocks, made into a very small naïve icon. The lines are soft and the edges carry hand-made error, with a little grain and paper texture, like a small mark drawn by hand and kept, not a cold commercial logo. Just a few soft, clear colours are taken from the photo. The symbol is very small, set on a large field of blank paper, centred, off-centre, against the edge or cropped; the white space is the real subject of the image. Only a few tiny words sit nearby, like a collection label or brand note.
-- **Keywords:** Minimal symbol · Naïve icon · Emotional mark · Extreme white space · Private collection · Very few colours
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 

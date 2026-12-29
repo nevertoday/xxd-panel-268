@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 268｜Quiet Symbol: compresses the subject of a photo into one tiny, quiet visual mark like a private collection stamp or organic, naive icon — just enough outline, pose and a few flat colour blocks to recall the original, soft lines, slight grain, paper texture and imperfect hand-drawn edges, a very small palette of soft, clear colours taken from the photo, the mark very small and placed centred, off-centre, against the edge or cropped on a large field of blank paper where the white space is the main element, and a few tiny words set as a collection label rather than a title. Not a commercial logo or cartoon. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-268 or asks for a tiny minimal symbol, naive icon or quiet personal mark from a photo.",
+  "skill_description": "XXD Panel 268｜Tiny Keepsake Icon · Symbolic Simplification · Collector Label: compresses the subject of a photo into one tiny, quiet visual mark like a private collection stamp or organic, naive icon — just enough outline, pose and a few flat colour blocks to recall the original, soft lines, slight grain, paper texture and imperfect hand-drawn edges, a very small palette of soft, clear colours taken from the photo, the mark very small and placed centred, off-centre, against the edge or cropped on a large field of blank paper where the white space is the main element, and a few tiny words set as a collection label rather than a title. Not a commercial logo or cartoon. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-268 or asks for a tiny minimal symbol, naive icon or quiet personal mark from a photo. Formerly Quiet Symbol.",
   "short_description": "极小一枚图记·符号化提炼·收藏小标签：把照片主体收成一个极小、安静、像私人收藏标记的视觉符号",
   "zh-CN": {
     "name": "极小一枚图记·符号化提炼·收藏小标签",
@@ -35,7 +35,24 @@
     ]
   },
   "en": {
-    "name": "Quiet Symbol",
+    "name": "Tiny Keepsake Icon · Symbolic Simplification · Collector Label",
+    "old_name": "Quiet Symbol",
+    "open": "A broad stretch of white paper sits empty, with one tiny mark in the centre and an even smaller line of text beneath it. An old leather glove and a bottle of ink both feel like things someone quietly tucked away.",
+    "points": [
+      {
+        "title": "Enlarging the bottle-label spider brings out the joke",
+        "text": "In the black ink bottle image, the spider sits small among the English lettering on the label, too tiny to make out its features. In the lower half, it is enlarged and printed on its own in the centre of an ivory page: its top hat, broad grin and long legs, one holding a dip pen, all come into view. That brings out the comic touch hidden in the label.",
+        "sample": "sample-03.png"
+      },
+      {
+        "title": "The stained glove becomes a keepsake stamp",
+        "text": "In the old leather glove image, deep brown fingers and a pale yellow palm are printed in layers, with rough edges and white gaps like unevenly inked marks. The stains that looked dirty in the original photo now feel like a workshop stamp, thanks to those handmade print marks and “WORK LEAVES A MARK”.",
+        "sample": "sample-02.png"
+      }
+    ],
+    "trick": "Start by making the subject small. Reduce the subject to an outline you can recognise at a glance, then set it in a large field of blank space. The less room it takes up, the more deliberate its presence feels. Two or three colours are enough; keep them soft, and leave the edges slightly uneven, as if drawn by hand. That keeps it from looking like a cold, impersonal logo.",
+    "trick_prompt": "Reduce the subject to a tiny visual symbol, set in a large field of blank space with visible paper grain; simplify the outline, use a few soft colour shapes, leave the edges slightly uneven by hand, and add one very small line of annotation beneath it.",
+    "when": "For everyday old objects, stationery or animals outdoors: an old leather glove, an old ink bottle, an origami crane or a Canada goose.",
     "tagline": "Compresses the subject of your photo into one tiny, quiet mark, like a stamp in a private collection.",
     "look": "Only the bit that instantly recalls the original remains: an outline, a pose and a few flat colour blocks, made into a very small naïve icon. The lines are soft and the edges carry hand-made error, with a little grain and paper texture, like a small mark drawn by hand and kept, not a cold commercial logo. Just a few soft, clear colours are taken from the photo. The symbol is very small, set on a large field of blank paper, centred, off-centre, against the edge or cropped; the white space is the real subject of the image. Only a few tiny words sit nearby, like a collection label or brand note.",
     "traits": ["Minimal symbol", "Naïve icon", "Emotional mark", "Extreme white space", "Private collection", "Very few colours"],
@@ -51,10 +68,27 @@
     ]
   },
   "ja": {
-    "name": "静かな記号",
-    "tagline": "写真の主役を、個人のコレクションに押された印のような、ごく小さく静かな記号にします。",
+    "name": "極小のしるし・記号的なデフォルメ・コレクションラベル",
+    "old_name": "静かな記号",
+    "open": "白い紙の大半は空白で、真ん中に小さなしるしがひとつ。その下には、さらに小さな文字が1行あります。古い革手袋もインク瓶も、誰かがそっとしまっておいた品のようです。",
+    "points": [
+      {
+        "title": "瓶ラベルのクモ、拡大するとおかしい",
+        "text": "黒インク瓶の絵では、クモはもともと瓶ラベルの英字に囲まれて小さく、顔の細部もよく見えません。下の絵では、クモを大きく描いて生成り色の紙の真ん中に刷っています。シルクハットに、にやりとした口元、つけペンを持つ長い脚まで見えて、ラベルに隠れていた滑稽さが伝わってきます。",
+        "sample": "sample-03.png"
+      },
+      {
+        "title": "汚れた手袋が工房の印に",
+        "text": "古い革手袋の絵では、濃い茶色の指と淡い黄色の手のひらが重ね刷りされ、ざらついた縁や白抜けが、インクを均一につけられなかったように見えます。元の写真では汚く見える染みも、この手作業の刷り跡と「WORK LEAVES A MARK」の組み合わせで、工房のスタンプのように見えてきます。",
+        "sample": "sample-02.png"
+      }
+    ],
+    "trick": "小さく描くことが、最初の決めどころです。主役はひと目でわかる輪郭だけに絞り、大きな余白に置きます。占める場所が小さいほど、主役があえて残されたもののように見えてきます。色は2、3色で十分です。少し柔らかい色にして、縁に手作業らしい不揃いさを残すと、無機質な商業ロゴとは違う表情になります。",
+    "trick_prompt": "主役を極小の視覚記号にまとめ、紙の目が見える大きな余白の中に置く。輪郭を簡略化し、柔らかな色を2、3色使い、縁には手作業らしい不揃いさを残す。下に極小の注記を1行添える。",
+    "when": "古い日用品や文房具、野外の動物を題材に。古い革手袋、古いインク瓶、折り鶴、カナダガンなど。",
+    "tagline": "写真の主役を、ごく小さく静かな記号にまとめ、個人のコレクションに添える印のように見せます。",
     "look": "見ればすぐもとのものを思い出せる部分だけを残します。一つの輪郭、一つの姿勢、少しの平らな色面で、とても小さな素朴なアイコンをつくります。線はやわらかく、縁には手仕事の誤差があり、わずかな粒子と紙の目が残り、冷たい商業ロゴではなく、手で描いて大切にとっておいた小さな印のようです。色は写真からやわらかく澄んだ数色だけを取ります。記号はとても小さく、広い白い紙面に置かれ、中央でも、ずらしても、端に寄せても、切れてもよく、余白こそが画面の主役です。そばにはコレクションのラベルやブランドの注記のような、ごく小さな文字がいくつかあるだけです。",
-    "traits": ["ミニマルな記号", "素朴なアイコン", "気持ちの印", "極端な余白", "個人のコレクション", "ごく少ない色"],
+    "traits": ["ミニマルなシンボル", "素朴なアイコン", "感情のしるし", "極端な余白", "個人のコレクション", "ごく少ない色"],
     "good": [
       "一目でわかる一つの主役：ペンギン、傘、松の木、風車",
       "自分にとって特別な小さなもの：古いマグカップ、家の猫、通い慣れたお店の入口",
@@ -67,10 +101,27 @@
     ]
   },
   "ko": {
-    "name": "고요한 기호",
-    "tagline": "사진 속 주인공을 개인 소장품에 찍은 도장 같은, 아주 작고 조용한 기호로 압축합니다.",
+    "name": "아주 작은 표식 · 기호적 단순화 · 소장용 라벨",
+    "old_name": "고요한 기호",
+    "open": "흰 종이는 넓게 비어 있고, 한가운데에 아주 작은 표식 하나와 그 아래 더 작은 글씨 한 줄만 있어요. 낡은 가죽 장갑 한 짝과 잉크병 한 개도 여기서는 누군가 살며시 간직해 둔 물건처럼 보여요.",
+    "points": [
+      {
+        "title": "병 라벨의 거미를 키우니 우스워져요",
+        "text": "검은 잉크병 그림에서는 거미가 원래 병 라벨의 영문 한가운데 작게 들어 있어 얼굴 표정을 알아보기 어려워요. 아래쪽 그림은 그 거미만 미색 종이 한가운데 크게 인쇄해 실크해트와 활짝 웃는 얼굴, 딥펜을 쥔 긴 다리까지 또렷하게 보여 줘요. 상표 속에 숨어 있던 우스운 느낌이 그제야 드러나요.",
+        "sample": "sample-03.png"
+      },
+      {
+        "title": "더러운 장갑이 공방 도장이 됐어요",
+        "text": "낡은 가죽 장갑 그림은 손가락은 짙은 갈색으로, 손바닥은 연노란색으로 나눠 찍었어요. 거친 가장자리와 비어 보이는 흰 부분은 잉크가 고르게 묻지 않은 듯해요. 원본 사진에서는 지저분해 보이던 얼룩이 이런 손맛 나는 인쇄 자국과 'WORK LEAVES A MARK'를 만나 공방의 도장처럼 보여요.",
+        "sample": "sample-02.png"
+      }
+    ],
+    "trick": "작게 그리는 일이 첫 번째 선택이에요. 주인공을 한눈에 알아볼 윤곽만 남기고 넓은 여백 안에 넣으면, 차지하는 자리가 작을수록 일부러 남겨 둔 것처럼 보여요. 색은 두세 가지만 고르고 부드럽게 조정해요. 가장자리를 손으로 그린 듯 조금 고르지 않게 두면 차가운 상업용 로고와 달라져요.",
+    "trick_prompt": "주인공을 아주 작은 시각 기호로 단순화하고, 종이 결이 느껴지는 넓은 여백 안에 배치하기; 윤곽을 단순하게 하고 부드러운 색면을 두세 가지만 사용하며, 가장자리는 손으로 만든 듯 약간 고르지 않게 하고, 아래에 아주 작은 주석 글씨 한 줄 넣기.",
+    "when": "일상의 낡은 물건, 문구류, 야외 동물에 잘 맞아요. 낡은 가죽 장갑 한 짝, 오래된 잉크병, 종이학 한 마리, 캐나다기러기 한 마리처럼요.",
+    "tagline": "사진 속 주인공을 아주 작고 조용한 시각 기호 하나로 압축해 개인 소장품에 붙이는 표식처럼 만들어요.",
     "look": "보자마자 원래의 것을 떠올리게 하는 부분만 남깁니다. 윤곽 하나, 자세 하나, 납작한 색면 몇 개로 아주 작은 천진한 아이콘을 만듭니다. 선은 부드럽고 가장자리에는 손으로 만든 오차가 있으며 약간의 입자와 종이 결이 남아, 차가운 상업 로고가 아니라 손으로 그려 간직해 온 작은 표식 같습니다. 색은 사진에서 부드럽고 맑은 몇 가지만 가져옵니다. 기호는 아주 작게 넓은 빈 종이 위에 놓이며, 가운데에 두거나 비켜 두거나 가장자리에 붙이거나 잘려도 되고, 여백이야말로 화면의 주인공입니다. 옆에는 소장품 라벨이나 브랜드 메모 같은 아주 작은 글씨 몇 자만 있습니다.",
-    "traits": ["미니멀 기호", "천진한 아이콘", "감정의 표식", "극단적 여백", "개인 소장품", "아주 적은 색"],
+    "traits": ["미니멀한 기호", "투박한 아이콘", "감정 표식", "극단적인 여백", "개인 소장품", "아주 적은 색"],
     "good": [
       "한눈에 알아보는 주인공 하나: 펭귄, 우산, 소나무, 풍차",
       "나에게 특별한 의미가 있는 작은 것: 오래된 머그잔, 집 고양이, 자주 가는 가게의 문",
@@ -83,10 +134,27 @@
     ]
   },
   "ar": {
-    "name": "الرمز الهادئ",
-    "tagline": "يضغط عنصر صورتك في علامة صغيرة جداً هادئة، كختم في مجموعة مقتنيات خاصة.",
+    "name": "علامة بصرية مصغّرة · اختزال رمزي · ملصق صغير للمقتنيات",
+    "old_name": "الرمز الهادئ",
+    "open": "على ورقة بيضاء مساحة واسعة خالية، وفي الوسط شارة صغيرة جداً، وتحتها سطر أصغر. قفاز جلدي قديم وقنينة حبر؛ كلاهما يبدو هنا كأنه غرض خبّأه أحدهم بهدوء.",
+    "points": [
+      {
+        "title": "عنكبوت الملصق يبدو مضحكاً بعد تكبيره",
+        "text": "في صورة قنينة الحبر الأسود، كان العنكبوت صغيراً بين الكلمات الإنجليزية على ملصق القنينة، حتى إن ملامحه بالكاد تُرى. في النصف السفلي، طُبع وحده بحجم أكبر في وسط ورقة بلون العاج؛ صار واضحاً بقبعته العالية وابتسامته العريضة وأرجله الطويلة التي تمسك قلماً للكتابة بالحبر، وهكذا ظهرت خفة ظله المخبأة في الشعار.",
+        "sample": "sample-03.png"
+      },
+      {
+        "title": "القفاز المتسخ صار ختماً تذكارياً",
+        "text": "في صورة القفاز الجلدي القديم، تداخل اللون البني الداكن للأصابع مع اللون الأصفر الفاتح لراحة اليد؛ وتوحي الحواف الخشنة ومواضع الورق البيضاء الظاهرة بأن الحبر لم يُوزَّع بالتساوي. البقع التي بدت متسخة في الصورة الأصلية، صارت مع أثر الطباعة اليدوية وعبارة «WORK LEAVES A MARK» كأنها ختم ورشة.",
+        "sample": "sample-02.png"
+      }
+    ],
+    "trick": "القرار الأول هو أن يكون الرسم صغيراً. اختزل العنصر الرئيسي إلى محيط الشكل بحيث يمكن التعرّف إليه من النظرة الأولى، وضعه وسط مساحة بيضاء واسعة؛ فكلما صغرت المساحة التي يشغلها، بدا كأنه تُرك هناك عن قصد. يكفي اختيار لونين أو ثلاثة بدرجات هادئة، مع حواف غير متساوية قليلاً توحي بلمسة اليد؛ عندها يبتعد عن برودة الشعارات التجارية.",
+    "trick_prompt": "اختزل العنصر الرئيسي إلى رمز بصري صغير جداً، وضعه وسط مساحة واسعة فارغة ذات نسيج ورقي؛ بسّط محيط الشكل، واستخدم مساحات لونية قليلة وهادئة، واجعل الحواف غير متساوية قليلاً بلمسة يدوية، وأضف أسفل الرمز سطراً صغيراً جداً من الكتابة التوضيحية.",
+    "when": "للأغراض اليومية القديمة، والقرطاسية، أو حيوانات تُرى في الخارج: قفاز جلدي قديم، أو قنينة حبر عتيقة، أو طائر ورقي مطوي، أو إوزة كندية.",
+    "tagline": "يحوّل العنصر الرئيسي في الصورة إلى رمز صغير جداً وهادئ، كأنه علامة خاصة في مجموعة مقتنيات.",
     "look": "لا يبقى إلا الجزء الذي يستحضر الأصل فوراً: خط خارجي ووقفة وبضع كتل لونية مسطّحة، تُصنع منها أيقونة فطرية صغيرة جداً. الخطوط ناعمة والحواف فيها أخطاء اليد، مع شيء من الحبيبات وملمس الورق، كعلامة صغيرة رُسمت باليد وحُفظت، لا كشعار تجاري بارد. لا تُؤخذ من الصورة إلا ألوان قليلة ناعمة صافية. الرمز صغير جداً، موضوع على مساحة واسعة من الورق الفارغ، في الوسط أو بعيداً عنه أو ملاصقاً للحافة أو مقتطعاً؛ والفراغ الأبيض هو البطل الحقيقي للصورة. ولا يجاوره إلا بضع كلمات صغيرة جداً، كبطاقة مقتنى أو ملاحظة علامة تجارية.",
-    "traits": ["رمز بسيط", "أيقونة فطرية", "علامة شعورية", "فراغ أبيض شديد", "مجموعة خاصة", "ألوان قليلة جداً"],
+    "traits": ["رمز بسيط للغاية", "أيقونة مرسومة ببساطة طفولية", "علامة عاطفية", "مساحة بيضاء شاسعة", "مجموعة مقتنيات خاصة", "ألوان قليلة جداً"],
     "good": [
       "عنصر واحد يُعرف من النظرة الأولى: بطريق، مظلة، شجرة صنوبر، طاحونة هواء",
       "أشياء صغيرة لها معنى عندك: كوب قديم، قطة البيت، باب متجرك المفضل",
